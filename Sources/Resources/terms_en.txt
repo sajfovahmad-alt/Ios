@@ -1,0 +1,17 @@
+Terms of Use
+
+Revision 1.1
+
+1. Service description
+Buben is a personal AI assistant powered by the Aether engine.
+
+2. Response quality
+Responses are generated automatically and may contain inaccuracies. They are not a substitute for advice from a medical, legal, or financial professional.
+
+3. Acceptable use
+You may not use the service for illegal activity, spam, attempts to bypass restrictions, or to harm others.
+
+4. Liability and changes
+The service is provided “as is.” These terms may be updated; the current version is available in this section and at the link below.
+
+If you withdraw your consent, a confirmation window will appear again before you can continue using the app.

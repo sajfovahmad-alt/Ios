@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Buben";
+"NSMicrophoneUsageDescription" = "Allow Buben to use the microphone for voice input.";
+"NSPhotoLibraryUsageDescription" = "Allow Buben to access photos attached to messages.";
+"NSSpeechRecognitionUsageDescription" = "Allow Buben to recognize your voice input.";

@@ -1,0 +1,18 @@
+Privacy Policy
+
+Revision 1.1
+
+Data we collect
+Your Telegram account is used for authentication. Your profile, chat history, and local interface settings may be stored.
+
+How data is used
+Messages are processed by the Aether engine to generate responses. If quality review is enabled, anonymized excerpts may be used to improve the service.
+
+Storage and security
+Personal conversations are stored in a database and associated with your Telegram account. Theme, language, and model preferences are saved locally on your device.
+
+Files and voice input
+Attached images and text files are sent only to process the current request. Speech recognition is performed by your device.
+
+Your rights
+You can export your data, delete individual chats, or clear your history in Data Management.

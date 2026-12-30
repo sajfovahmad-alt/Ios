@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Бубен";
+"NSMicrophoneUsageDescription" = "Разрешите Бубену использовать микрофон для голосового ввода.";
+"NSPhotoLibraryUsageDescription" = "Разрешите Бубену открывать фотографии для вложений.";
+"NSSpeechRecognitionUsageDescription" = "Разрешите Бубену распознавать голосовой ввод.";

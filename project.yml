@@ -1,0 +1,13 @@
+name: Buben
+options: {deploymentTarget: {iOS: "26.0"}}
+targets:
+  Buben:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.buben.app
+        INFOPLIST_FILE: Sources/Info.plist
+        CODE_SIGNING_ALLOWED: NO
+        SWIFT_VERSION: "5.0"
