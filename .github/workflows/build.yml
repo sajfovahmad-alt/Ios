@@ -2,11 +2,11 @@ name: Build IPA
 on: [push, workflow_dispatch]
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v4
       - uses: maxim-lobanov/setup-xcode@v1
-        with: {xcode-version: latest-stable}
+        with: {xcode-version: '27.1'}
       - run: brew install xcodegen && xcodegen generate
       - run: xcodebuild -project Buben.xcodeproj -scheme Buben -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
       - run: mkdir -p Payload && cp -R build/Build/Products/Release-iphoneos/Buben.app Payload/ && zip -r Buben.ipa Payload
